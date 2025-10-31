@@ -1,0 +1,17 @@
+node_modules/
+
+build
+
+*.md
+
+tests/
+
+types/
+
+dist/
+
+.turbo/
+
+*.lock
+
+.gitignore

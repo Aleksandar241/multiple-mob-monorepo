@@ -1,0 +1,35 @@
+{
+  "name": "@repo/plugins",
+  "version": "0.0.0",
+  "private": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "tsup --watch",
+    "build": "tsup",
+    "tsc:check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "workspace:*",
+    "@repo/eslint-config": "workspace:*",
+    "expo": "~53.0.20"
+  },
+  "peerDependencies": {
+    "expo": "*"
+  },
+  "exports": {
+    "./setupEnvConfig": {
+      "import": "./dist/setupEnvConfig.mjs",
+      "require": "./dist/setupEnvConfig.cjs"
+    },
+    "./iosPermissions": {
+      "import": "./dist/iosPermissions.mjs",
+      "require": "./dist/iosPermissions.cjs"
+    },
+    "./notifeeSetup": {
+      "import": "./dist/notifeeSetup.mjs",
+      "require": "./dist/notifeeSetup.cjs"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": "@repo/hooks",
+  "version": "0.0.0",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "prebuild": "pnpm exec generate-entries && pnpm exec generate-exports",
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist",
+    "tsc:check": "tsc --noEmit",
+    "lint": "eslint '**/*.{js,jsx,ts,tsx}'",
+    "lint:fix": "eslint --fix '**/*.{js,jsx,ts,tsx}'",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "expo-router": "~5.1.4",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@repo/types": "workspace:*",
+    "@repo/scripts": "workspace:*",
+    "@testing-library/react": "^16.3.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.0.10",
+    "jest": "^30.0.5",
+    "jest-environment-jsdom": "^30.0.5",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2"
+  },
+  "peerDependencies": {
+    "expo-router": "~5.1.4",
+    "react": ">=19",
+    "react-native": ">=0.79.5",
+    "@repo/utils": "*"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./useAbortableEffect": {
+      "import": "./dist/useAbortableEffect/index.mjs",
+      "require": "./dist/useAbortableEffect/index.cjs"
+    },
+    "./useActiveRoutes": {
+      "import": "./dist/useActiveRoutes/index.mjs",
+      "require": "./dist/useActiveRoutes/index.cjs"
+    },
+    "./useAppState": {
+      "import": "./dist/useAppState/index.mjs",
+      "require": "./dist/useAppState/index.cjs"
+    },
+    "./useDebounce": {
+      "import": "./dist/useDebounce/index.mjs",
+      "require": "./dist/useDebounce/index.cjs"
+    },
+    "./useDeepEffect": {
+      "import": "./dist/useDeepEffect/index.mjs",
+      "require": "./dist/useDeepEffect/index.cjs"
+    },
+    "./useGuardedAbortableEffect": {
+      "import": "./dist/useGuardedAbortableEffect/index.mjs",
+      "require": "./dist/useGuardedAbortableEffect/index.cjs"
+    },
+    "./useGuardedEffect": {
+      "import": "./dist/useGuardedEffect/index.mjs",
+      "require": "./dist/useGuardedEffect/index.cjs"
+    },
+    "./useNavigation": {
+      "import": "./dist/useNavigation/index.mjs",
+      "require": "./dist/useNavigation/index.cjs"
+    },
+    "./useStableCallback": {
+      "import": "./dist/useStableCallback/index.mjs",
+      "require": "./dist/useStableCallback/index.cjs"
+    },
+    "./useThrottle": {
+      "import": "./dist/useThrottle/index.mjs",
+      "require": "./dist/useThrottle/index.cjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      ".": [
+        "dist/index.d.ts"
+      ],
+      "useAbortableEffect": [
+        "dist/useAbortableEffect/index.d.ts"
+      ],
+      "useActiveRoutes": [
+        "dist/useActiveRoutes/index.d.ts"
+      ],
+      "useAppState": [
+        "dist/useAppState/index.d.ts"
+      ],
+      "useDebounce": [
+        "dist/useDebounce/index.d.ts"
+      ],
+      "useDeepEffect": [
+        "dist/useDeepEffect/index.d.ts"
+      ],
+      "useGuardedAbortableEffect": [
+        "dist/useGuardedAbortableEffect/index.d.ts"
+      ],
+      "useGuardedEffect": [
+        "dist/useGuardedEffect/index.d.ts"
+      ],
+      "useNavigation": [
+        "dist/useNavigation/index.d.ts"
+      ],
+      "useStableCallback": [
+        "dist/useStableCallback/index.d.ts"
+      ],
+      "useThrottle": [
+        "dist/useThrottle/index.d.ts"
+      ]
+    }
+  }
+}

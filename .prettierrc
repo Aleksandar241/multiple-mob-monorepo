@@ -1,0 +1,29 @@
+{
+  "arrowParens": "avoid",
+  "bracketSameLine": true,
+  "bracketSpacing": true,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "trailingComma": "all",
+  "importOrder": [
+    "^react$",
+    "^react-native$",
+    "<THIRD_PARTY_MODULES>",
+    "^@repo/(.*)$",
+    "^@/features/(.*)$",
+    "^@/constants$",
+    "^@/hooks$",
+    "^@/utils$",
+    "^@/navigation$",
+    "^@/translations$",
+    "^@/stores$",
+    "^@/services$",
+    "^@/components$",
+    "^@/types$",
+    "^[./]"
+  ],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+  "plugins": ["@trivago/prettier-plugin-sort-imports"]
+
+}

@@ -1,0 +1,1 @@
+import{e as o}from"./react-Bb9A6Fz4.js";import{e}from"./entry-preview-docs-CtJFLPj-.js";import{L as t}from"./iframe-Bkkndtvf.js";import"./chunk-XP5HYGXS-D5tuasO7.js";import"./index-C9jRDyM_.js";import"./index-DoKxeWzX.js";function d(r){return t({...r,addons:[o,e,...r.addons??[]]})}export{d as __definePreview};

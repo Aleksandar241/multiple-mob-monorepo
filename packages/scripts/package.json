@@ -1,0 +1,52 @@
+{
+  "name": "@repo/scripts",
+  "version": "0.0.0",
+  "private": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "tsc:check": "tsc --noEmit",
+    "xcode": "^3.0.1"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "expo": "~53.0.20"
+  },
+  "peerDependencies": {
+    "@dotenvx/dotenvx": "^1.49.0",
+    "expo": "*"
+  },
+  "exports": {
+    "./encryptEnvFiles": {
+      "import": "./dist/encryptEnvFiles.mjs",
+      "require": "./dist/encryptEnvFiles.cjs"
+    },
+    "./decryptEnvFile": {
+      "import": "./dist/decryptEnvFile.mjs",
+      "require": "./dist/decryptEnvFile.cjs"
+    },
+    "./generateEntries": {
+      "import": "./dist/generateEntries.mjs",
+      "require": "./dist/generateEntries.cjs"
+    },
+    "./generateExports": {
+      "import": "./dist/generateExports.mjs",
+      "require": "./dist/generateExports.cjs"
+    },
+     "./generateNonBarrelEntries": {
+      "import": "./dist/generateExports.mjs",
+      "require": "./dist/generateExports.cjs"
+    }
+  },
+  "bin": {
+    "encrypt-env-files": "./dist/encryptEnvFiles.cjs",
+    "decrypt-env-file": "./dist/decryptEnvFile.cjs",
+    "generate-entries": "./dist/generateEntries.cjs",
+    "generate-exports": "./dist/generateExports.cjs",
+    "generate-non-barrel-entries": "./dist/generateNonBarrelEntries.cjs"
+  }
+}

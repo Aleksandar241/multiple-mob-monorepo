@@ -1,0 +1,28 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "test": "jest",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json}\"",
+    "tsc:check": "turbo run tsc:check",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "detectCircularDependencies": "dpdm --no-warning --no-tree  'packages/**/src/**/*.{ts,tsx,js,jsx}' 'apps/**/**/*.{ts,tsx,js,jsx}'"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "github:trivago/prettier-plugin-sort-imports",
+    "dpdm": "^3.14.0",
+    "prettier": "^3.6.2",
+    "tsup": "8.5.0",
+    "turbo": "^2.5.5",
+    "typescript": "~5.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "with-react-native-web",
+  "packageManager": "pnpm@10.14.0"
+}

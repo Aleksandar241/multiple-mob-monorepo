@@ -1,0 +1,25 @@
+{
+  "extends": "@repo/typescript-config/base.json",
+  "include": ["."],
+  "exclude": ["dist", "build", "node_modules"],
+  "compilerOptions": {
+    "strict": true,
+    "target": "ESNext", 
+    "jsx": "react",
+    "module": "ESNext" ,
+    "esModuleInterop": true,
+    "paths": {
+      "test-utils": ["./tests/test-utils"],
+      "@/components": ["./src/components"],
+      "@/components/base": ["./src/components/base"],
+      "@/components/feature": ["./src/components/feature"],
+      "@/theme": ["./src/theme"],
+      "@/icons": ["./src/icons"],
+      "@/components/*": ["./src/components/*"],
+      "@/components/base/*": ["./src/components/base/*"],
+      "@/components/feature/*": ["./src/components/feature/*"],
+      "@/theme/*": ["./src/theme/*"],
+      "@/icons/*": ["./src/icons/*"],
+    }
+  }
+}

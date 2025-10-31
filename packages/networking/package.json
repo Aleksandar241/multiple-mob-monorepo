@@ -1,0 +1,164 @@
+{
+  "name": "@repo/networking",
+  "version": "0.0.0",
+  "scripts": {
+    "prebuild": "pnpm exec generate-entries && pnpm exec generate-exports",
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist",
+    "tsc:check": "tsc --noEmit",
+    "lint": "eslint '**/*.{js,jsx,ts,tsx}'",
+    "lint:fix": "eslint --fix '**/*.{js,jsx,ts,tsx}'",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@react-navigation/native": "^7.1.6",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@repo/scripts": "workspace:*",
+    "@types/react": "~19.0.10",
+    "expo-network": "^7.1.5",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-config": "^1.5.6",
+    "react-native-keychain": "^10.0.0",
+    "react-native-ssl-public-key-pinning": "^1.2.6",
+    "@repo/db": "workspace:*"
+  },
+  "peerDependencies": {
+    "@react-navigation/native": "^7.1.6",
+    "expo-build-properties": "^0.14.8",
+    "expo-network": "^7.1.5",
+    "react": ">=19",
+    "react-native": ">=0.79.5",
+    "react-native-config": ">=1.5",
+    "react-native-keychain": "^10.0.0",
+    "react-native-ssl-public-key-pinning": "^1.2.6",
+    "@repo/db": "*"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@tanstack/react-query": "^5.85.3",
+    "axios": "^1.11.0"
+  },
+  "exports": {
+    "./hooks": {
+      "import": "./dist/hooks/index.mjs",
+      "require": "./dist/hooks/index.cjs"
+    },
+    "./hooks/useEnableRefetchOnAppFocus": {
+      "import": "./dist/hooks/useEnableRefetchOnAppFocus/index.mjs",
+      "require": "./dist/hooks/useEnableRefetchOnAppFocus/index.cjs"
+    },
+    "./hooks/useMutation": {
+      "import": "./dist/hooks/useMutation/index.mjs",
+      "require": "./dist/hooks/useMutation/index.cjs"
+    },
+    "./hooks/useNetworkListener": {
+      "import": "./dist/hooks/useNetworkListener/index.mjs",
+      "require": "./dist/hooks/useNetworkListener/index.cjs"
+    },
+    "./hooks/useQueries": {
+      "import": "./dist/hooks/useQueries/index.mjs",
+      "require": "./dist/hooks/useQueries/index.cjs"
+    },
+    "./hooks/useQuery": {
+      "import": "./dist/hooks/useQuery/index.mjs",
+      "require": "./dist/hooks/useQuery/index.cjs"
+    },
+    "./hooks/useRefreshOnFocus": {
+      "import": "./dist/hooks/useRefreshOnFocus/index.mjs",
+      "require": "./dist/hooks/useRefreshOnFocus/index.cjs"
+    },
+    "./hooks/useSslCheck": {
+      "import": "./dist/hooks/useSslCheck/index.mjs",
+      "require": "./dist/hooks/useSslCheck/index.cjs"
+    },
+    "./providers": {
+      "import": "./dist/providers/index.mjs",
+      "require": "./dist/providers/index.cjs"
+    },
+    "./utils": {
+      "import": "./dist/utils/index.mjs",
+      "require": "./dist/utils/index.cjs"
+    },
+    "./utils/api": {
+      "import": "./dist/utils/api/index.mjs",
+      "require": "./dist/utils/api/index.cjs"
+    },
+    "./utils/authStorage": {
+      "import": "./dist/utils/authStorage/index.mjs",
+      "require": "./dist/utils/authStorage/index.cjs"
+    },
+    "./utils/communicationStorage": {
+      "import": "./dist/utils/communicationStorage/index.mjs",
+      "require": "./dist/utils/communicationStorage/index.cjs"
+    },
+    "./utils/initializeSSLPinning": {
+      "import": "./dist/utils/initializeSSLPinning/index.mjs",
+      "require": "./dist/utils/initializeSSLPinning/index.cjs"
+    },
+    "./utils/network": {
+      "import": "./dist/utils/network/index.mjs",
+      "require": "./dist/utils/network/index.cjs"
+    },
+    "./utils/queryClient": {
+      "import": "./dist/utils/queryClient/index.mjs",
+      "require": "./dist/utils/queryClient/index.cjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "hooks": [
+        "dist/hooks/index.d.ts"
+      ],
+      "hooks/useEnableRefetchOnAppFocus": [
+        "dist/hooks/useEnableRefetchOnAppFocus/index.d.ts"
+      ],
+      "hooks/useMutation": [
+        "dist/hooks/useMutation/index.d.ts"
+      ],
+      "hooks/useNetworkListener": [
+        "dist/hooks/useNetworkListener/index.d.ts"
+      ],
+      "hooks/useQueries": [
+        "dist/hooks/useQueries/index.d.ts"
+      ],
+      "hooks/useQuery": [
+        "dist/hooks/useQuery/index.d.ts"
+      ],
+      "hooks/useRefreshOnFocus": [
+        "dist/hooks/useRefreshOnFocus/index.d.ts"
+      ],
+      "hooks/useSslCheck": [
+        "dist/hooks/useSslCheck/index.d.ts"
+      ],
+      "providers": [
+        "dist/providers/index.d.ts"
+      ],
+      "utils": [
+        "dist/utils/index.d.ts"
+      ],
+      "utils/api": [
+        "dist/utils/api/index.d.ts"
+      ],
+      "utils/authStorage": [
+        "dist/utils/authStorage/index.d.ts"
+      ],
+      "utils/communicationStorage": [
+        "dist/utils/communicationStorage/index.d.ts"
+      ],
+      "utils/initializeSSLPinning": [
+        "dist/utils/initializeSSLPinning/index.d.ts"
+      ],
+      "utils/network": [
+        "dist/utils/network/index.d.ts"
+      ],
+      "utils/queryClient": [
+        "dist/utils/queryClient/index.d.ts"
+      ]
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "name": "@repo/ui",
+  "version": "0.0.0",
+  "scripts": {
+    "prebuild": "pnpm exec generate-entries --read-all=icons  --exclude=.stories.tsx && pnpm exec generate-exports --read-all=icons  --exclude=.stories.tsx",
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist",
+    "tsc:check": "tsc --noEmit",
+    "lint": "eslint '**/*.{js,jsx,ts,tsx}'",
+    "lint:fix": "eslint --fix '**/*.{js,jsx,ts,tsx}'",
+    "icons:gen": "node scripts/icon-gen.js",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-export-namespace-from": "^7.18.9",
+    "@react-native/babel-preset": "^0.81.0",
+    "@react-navigation/native": "^7.1.6",
+    "@repo/db": "workspace:*",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/hooks": "workspace:*",
+    "@repo/localization": "workspace:*",
+    "@repo/scripts": "workspace:*",
+    "@repo/types": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@storybook/addon-actions": "^8.6.12",
+    "@storybook/addon-designs": "^8.2.1",
+    "@storybook/addon-docs": "^8.6.12",
+    "@storybook/addon-essentials": "^8.6.12",
+    "@storybook/addon-highlight": "^8.6.12",
+    "@storybook/addon-links": "^8.6.12",
+    "@storybook/manager-api": "^8.6.12",
+    "@storybook/react-native-web-vite": "^8.6.12",
+    "@storybook/theming": "^8.6.14",
+    "@svgr/cli": "^8.1.0",
+    "@testing-library/react-native": "^13.3.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.0.10",
+    "@types/react-test-renderer": "^19.0.0",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "babel-plugin-react-compiler": "19.1.0-rc.2",
+    "esbuild-plugin-svgr": "^3.1.1",
+    "eslint-plugin-storybook": "^9.1.2",
+    "expo": "~53.0.20",
+    "expo-linear-gradient": "^14.1.5",
+    "jest": "^30.0.5",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-keyboard-controller": "^1.18.5",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-svg": "^15.12.1",
+    "react-native-web": "~0.20.0",
+    "react-test-renderer": "19.0.0",
+    "storybook": "^8.6.12",
+    "vite": "^6.0.0",
+    "vite-plugin-react-native-web": "^2.2.1",
+    "vite-plugin-svgr": "^4.3.0"
+  },
+  "peerDependencies": {
+    "@repo/db": "*",
+    "@repo/hooks": "*",
+    "@repo/localization": "*",
+    "expo": "~53.0.20",
+    "expo-linear-gradient": "^14.1.5",
+    "react": ">=19",
+    "react-native": ">=0.79.5",
+    "react-native-edge-to-edge": ">=1.6",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-keyboard-controller": "^1.18.5",
+    "react-native-nitro-modules": "0.27.5",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-svg": "^15.12.1",
+    "react-native-unistyles": ">=3"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    "./components/base": {
+      "import": "./dist/components/base/index.mjs",
+      "require": "./dist/components/base/index.cjs"
+    },
+    "./components/base/BottomSheet": {
+      "import": "./dist/components/base/BottomSheet/index.mjs",
+      "require": "./dist/components/base/BottomSheet/index.cjs"
+    },
+    "./components/base/Icon": {
+      "import": "./dist/components/base/Icon/index.mjs",
+      "require": "./dist/components/base/Icon/index.cjs"
+    },
+    "./components/base/LinearGradient": {
+      "import": "./dist/components/base/LinearGradient/index.mjs",
+      "require": "./dist/components/base/LinearGradient/index.cjs"
+    },
+    "./components/base/Pressable": {
+      "import": "./dist/components/base/Pressable/index.mjs",
+      "require": "./dist/components/base/Pressable/index.cjs"
+    },
+    "./components/base/Screen": {
+      "import": "./dist/components/base/Screen/index.mjs",
+      "require": "./dist/components/base/Screen/index.cjs"
+    },
+    "./components/base/Skeleton": {
+      "import": "./dist/components/base/Skeleton/index.mjs",
+      "require": "./dist/components/base/Skeleton/index.cjs"
+    },
+    "./components/base/Text": {
+      "import": "./dist/components/base/Text/index.mjs",
+      "require": "./dist/components/base/Text/index.cjs"
+    },
+    "./components/feature": {
+      "import": "./dist/components/feature/index.mjs",
+      "require": "./dist/components/feature/index.cjs"
+    },
+    "./components/feature/Pin": {
+      "import": "./dist/components/feature/Pin/index.mjs",
+      "require": "./dist/components/feature/Pin/index.cjs"
+    },
+    "./theme": {
+      "import": "./dist/theme/index.mjs",
+      "require": "./dist/theme/index.cjs"
+    },
+    "./icons/2FaOutline": {
+      "import": "./dist/icons/2FaOutline.mjs",
+      "require": "./dist/icons/2FaOutline.cjs"
+    },
+    "./icons/index": {
+      "import": "./dist/icons/index.mjs",
+      "require": "./dist/icons/index.cjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "components/base": [
+        "dist/components/base/index.d.ts"
+      ],
+      "components/base/BottomSheet": [
+        "dist/components/base/BottomSheet/index.d.ts"
+      ],
+      "components/base/Icon": [
+        "dist/components/base/Icon/index.d.ts"
+      ],
+      "components/base/LinearGradient": [
+        "dist/components/base/LinearGradient/index.d.ts"
+      ],
+      "components/base/Pressable": [
+        "dist/components/base/Pressable/index.d.ts"
+      ],
+      "components/base/Screen": [
+        "dist/components/base/Screen/index.d.ts"
+      ],
+      "components/base/Skeleton": [
+        "dist/components/base/Skeleton/index.d.ts"
+      ],
+      "components/base/Text": [
+        "dist/components/base/Text/index.d.ts"
+      ],
+      "components/feature": [
+        "dist/components/feature/index.d.ts"
+      ],
+      "components/feature/Pin": [
+        "dist/components/feature/Pin/index.d.ts"
+      ],
+      "theme": [
+        "dist/theme/index.d.ts"
+      ],
+      "icons/2FaOutline": [
+        "dist/icons/2FaOutline.d.ts"
+      ],
+      "icons/index": [
+        "dist/icons/index.d.ts"
+      ]
+    }
+  }
+}

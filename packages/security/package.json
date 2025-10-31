@@ -1,0 +1,45 @@
+{
+  "name": "@repo/security",
+  "version": "0.0.0",
+  "main": "./dist/index.cjs",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/index.mjs",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist",
+    "tsc:check": "tsc --noEmit",
+    "lint": "eslint '**/*.{js,jsx,ts,tsx}'",
+    "lint:fix": "eslint --fix '**/*.{js,jsx,ts,tsx}'",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@repo/hooks": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/react": "~19.0.10",
+    "expo-device": "^7.1.4",
+    "expo-screen-capture": "^7.2.0",
+    "jail-monkey": "^2.8.4",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "@repo/eslint-config": "workspace:*",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "jest": "^30.0.5",
+    "jest-environment-jsdom": "^30.0.5",
+    "@testing-library/react": "^16.3.0",
+    "@types/jest": "^30.0.0",
+    "react-native-config": "^1.5.6"
+  },
+  "peerDependencies": {
+    "expo-device": ">=7.1.4",
+    "jail-monkey": ">=2.8.4",
+    "expo-screen-capture": ">=7.2.0",
+    "react": ">=19",
+    "react-native": ">=0.79.5",
+    "react-native-config": ">=1.5"
+  },
+  "files": [
+    "dist"
+  ]
+}

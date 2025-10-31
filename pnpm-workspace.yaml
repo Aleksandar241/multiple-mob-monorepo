@@ -1,0 +1,10 @@
+packages:
+  - apps/*
+  - packages/*
+
+ignoredBuiltDependencies:
+  - esbuild
+  - react-native-nitro-modules
+  - unrs-resolver
+
+nodeLinker: hoisted

@@ -1,0 +1,28 @@
+{
+  "name": "@repo/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "tsc:check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "eslint": "^9.25.0",
+    "eslint-config-expo": "~9.2.0"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "workspace:*"
+  },
+  "main": "dist/eslint-base-config.cjs",
+  "module": "dist/eslint-base-config.mjs",
+  "types": "dist/eslint-base-config.d.ts",
+  "exports": {
+    "./base": {
+      "import": "./dist/eslint-base-config.mjs",
+      "require": "./dist/eslint-base-config.cjs"
+    }
+  }
+}
